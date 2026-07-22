@@ -81,18 +81,18 @@ export default function Home() {
           variants={containerVariants}
           initial="hidden"
           animate="show"
-          className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 flex flex-col items-center text-center"
+          className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-12 flex flex-col items-center text-center"
         >
-          <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-sm font-medium text-zinc-600 dark:text-zinc-300 mb-8 backdrop-blur-md shadow-sm">
+          <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-sm font-medium text-zinc-600 dark:text-zinc-300 mb-5 backdrop-blur-md shadow-sm">
             <span className="flex h-2 w-2 rounded-full bg-indigo-500 animate-pulse" />
             GPT-5.5 Powered Translation Engine
           </motion.div>
           
-          <motion.h1 variants={itemVariants} className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-zinc-900 dark:text-white mb-6 font-heading max-w-4xl drop-shadow-sm">
+          <motion.h1 variants={itemVariants} className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-zinc-900 dark:text-white mb-3 font-heading max-w-4xl drop-shadow-sm">
             Enterprise Document Translation, <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-500 dark:from-indigo-400 dark:to-purple-400">Perfected.</span>
           </motion.h1>
           
-          <motion.p variants={itemVariants} className="text-lg sm:text-xl text-zinc-600 dark:text-zinc-400 max-w-2xl mb-12">
+          <motion.p variants={itemVariants} className="text-lg sm:text-xl text-zinc-600 dark:text-zinc-400 max-w-2xl mb-8">
             Translate English documents into Modern Standard Arabic instantly. We preserve your formatting, structure, and layout with 99% accuracy.
           </motion.p>
           
