@@ -1,12 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { GoogleGenAI } from "@google/genai";
-import pdfParse from "pdf-parse";
+import { PDFParse } from "pdf-parse";
 import mammoth from "mammoth";
-
-// Polyfill for Netlify Serverless environment (fixes DOMMatrix is not defined error)
-if (typeof global !== "undefined" && typeof global.DOMMatrix === "undefined") {
-  (global as any).DOMMatrix = class DOMMatrix {};
-}
 
 // Initialize Gemini client
 const ai = new GoogleGenAI({
@@ -30,7 +25,8 @@ export async function POST(req: NextRequest) {
 
     // Parse the file based on its type
     if (file.type === "application/pdf" || file.name.endsWith(".pdf")) {
-      const data = await pdfParse(buffer);
+      const parser = new PDFParse({ data: buffer });
+      const data = await parser.getText();
       extractedText = data.text;
     } else if (
       file.type === "application/vnd.openxmlformats-officedocument.wordprocessingml.document" || 
